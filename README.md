@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=24627-39-249">
-  <img src="assets/header-light.svg?v=24627-39-249" alt="Vitor Pelegrini, software engineer and founder of VSync Lab. Full-stack and native software, from the database to the taskbar." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=26177-40-250">
+  <img src="assets/header-light.svg?v=26177-40-250" alt="Vitor Pelegrini, software engineer and founder of VSync Lab. Full-stack and native software, from the database to the taskbar." width="100%">
 </picture>
 
 <p align="center">
