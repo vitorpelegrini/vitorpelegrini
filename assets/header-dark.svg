@@ -46,9 +46,9 @@
     <text x="150" y="406" class="num" fill="#ffffff"><tspan font-size="24" font-weight="600">44,864</tspan><tspan font-size="14" fill="#9a9a9a" dx="6">contributions</tspan></text>
     <circle cx="154" cy="422" r="4" fill="#4cc2ff"/>
     <text x="340" y="378" font-size="13" font-weight="600" letter-spacing=".6" fill="#9a9a9a">ACTIVE DAYS</text>
-    <text x="340" y="406" class="num" fill="#ffffff"><tspan font-size="24" font-weight="600">267</tspan><tspan font-size="14" fill="#9a9a9a" dx="6">/ 368</tspan></text>
+    <text x="340" y="406" class="num" fill="#ffffff"><tspan font-size="24" font-weight="600">267</tspan><tspan font-size="14" fill="#9a9a9a" dx="6">/ 369</tspan></text>
     <rect x="340" y="419" width="150" height="6" rx="3" fill="#3a3a3a"/>
-         <rect x="340" y="419" width="108.8" height="6" rx="3" fill="#4ade80"/>
+         <rect x="340" y="419" width="108.5" height="6" rx="3" fill="#4ade80"/>
     <text x="530" y="378" font-size="13" font-weight="600" letter-spacing=".6" fill="#9a9a9a">STREAK</text>
     <text x="530" y="406" class="num" fill="#ffffff"><tspan font-size="24" font-weight="600">10</tspan><tspan font-size="14" fill="#9a9a9a" dx="6">days / best 48</tspan></text>
     <rect x="530" y="419" width="170" height="6" rx="3" fill="#3a3a3a"/>
