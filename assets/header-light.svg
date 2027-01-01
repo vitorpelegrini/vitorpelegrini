@@ -42,17 +42,17 @@
     <rect x="80" y="381" width="13" height="13" rx="2.5" fill="#0078d4"/><rect x="95" y="381" width="13" height="13" rx="2.5" fill="#0078d4"/><rect x="80" y="396" width="13" height="13" rx="2.5" fill="#0078d4"/><rect x="95" y="396" width="13" height="13" rx="2.5" fill="#0078d4"/>
     <line x1="128" x2="128" y1="374" y2="418" stroke="#e3e3e3" stroke-width="1.5"/>
     
-    <text x="150" y="378" font-size="13" font-weight="600" letter-spacing=".6" fill="#6b6b6b">2026</text>
-    <text x="150" y="406" class="num" fill="#141414"><tspan font-size="24" font-weight="600">44,864</tspan><tspan font-size="14" fill="#6b6b6b" dx="6">contributions</tspan></text>
+    <text x="150" y="378" font-size="13" font-weight="600" letter-spacing=".6" fill="#6b6b6b">2027</text>
+    <text x="150" y="406" class="num" fill="#141414"><tspan font-size="24" font-weight="600">0</tspan><tspan font-size="14" fill="#6b6b6b" dx="6">contributions</tspan></text>
     <circle cx="154" cy="422" r="4" fill="#0078d4"/>
     <text x="340" y="378" font-size="13" font-weight="600" letter-spacing=".6" fill="#6b6b6b">ACTIVE DAYS</text>
-    <text x="340" y="406" class="num" fill="#141414"><tspan font-size="24" font-weight="600">267</tspan><tspan font-size="14" fill="#6b6b6b" dx="6">/ 369</tspan></text>
+    <text x="340" y="406" class="num" fill="#141414"><tspan font-size="24" font-weight="600">267</tspan><tspan font-size="14" fill="#6b6b6b" dx="6">/ 370</tspan></text>
     <rect x="340" y="419" width="150" height="6" rx="3" fill="#e6e6e6"/>
-         <rect x="340" y="419" width="108.5" height="6" rx="3" fill="#16a34a"/>
+         <rect x="340" y="419" width="108.2" height="6" rx="3" fill="#16a34a"/>
     <text x="530" y="378" font-size="13" font-weight="600" letter-spacing=".6" fill="#6b6b6b">STREAK</text>
-    <text x="530" y="406" class="num" fill="#141414"><tspan font-size="24" font-weight="600">10</tspan><tspan font-size="14" fill="#6b6b6b" dx="6">days / best 48</tspan></text>
+    <text x="530" y="406" class="num" fill="#141414"><tspan font-size="24" font-weight="600">0</tspan><tspan font-size="14" fill="#6b6b6b" dx="6">days / best 48</tspan></text>
     <rect x="530" y="419" width="170" height="6" rx="3" fill="#e6e6e6"/>
-         <rect x="530" y="419" width="35.4" height="6" rx="3" fill="#c27803"/>
+         <rect x="530" y="419" width="6.0" height="6" rx="3" fill="#c27803"/>
     <text x="740" y="378" font-size="13" font-weight="600" letter-spacing=".6" fill="#6b6b6b">BUSIEST DAY</text>
     <text x="740" y="406" class="num" fill="#141414"><tspan font-size="24" font-weight="600">2,510</tspan><tspan font-size="14" fill="#6b6b6b" dx="6">contributions</tspan></text>
     <circle cx="744" cy="422" r="4" fill="#db2777"/>
